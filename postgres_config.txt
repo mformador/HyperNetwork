@@ -1,0 +1,7 @@
+﻿Login attributes for http://localhost:8080/
+
+System: PostgreSQL
+Server: hyper-postgres
+Username: hyper
+Password: hyper2023
+Database: hyper-db
